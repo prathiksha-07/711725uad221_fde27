@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-30T09:44:47Z",
+  "generated_at": "2026-12-30T09:55:46Z",
   "installation_id": "3d07beea-aa5a-4c06-9e72-05a5d1111d2b",
   "integrity_flags": [],
-  "log_head_hash": "cc502fc42163ec9d726f570fbbecb7cc448ce565f7d9680ab769d3df7445d38d",
-  "log_head_seq": 34,
-  "previous_commit": "3f9f34b41e62d3f33f61ba4ba29f505fd67e9ca7",
-  "previous_snapshot_hash": "b9fff7a057c2d97cc9f39e65492d247e0173d12be88de82f4b71b8850af56748",
+  "log_head_hash": "e591843d707cf630b5d5e9b44f390f1a89e79d20065acbc16c1e1c7b69462c62",
+  "log_head_seq": 36,
+  "previous_commit": "ce420721e113dc12967c2406ea035d0812084f8e",
+  "previous_snapshot_hash": "9dcda7c94140da6ccd8d2c94989e3767f6502d6444743f15b7760b36ec26bddf",
   "sealed_count": 1,
   "sealed_head_sha256": "c8bb3e66156722368ba5b4c51027fc6eae3e7910dd3da7e282d8907a46942c52",
-  "snapshot_id": "2d71e6ad-c0d3-45d4-8e76-9da49c71e177",
+  "snapshot_id": "3e16b5cc-c704-4583-9292-ef2481c4831d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,14 @@
       {
         "earned_at": "2026-12-29T09:44:45Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-30T09:53:11Z",
+        "id": "improver"
+      },
+      {
+        "earned_at": "2026-12-30T09:53:11Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -190,10 +198,10 @@
           },
           {
             "activity_id": "d2-clean-answer",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 4,
-              "score": 3
+              "score": 4
             },
             "passed": true
           },
@@ -217,9 +225,12 @@
           },
           {
             "activity_id": "d2-fix-or",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d2-gate-program",
@@ -303,7 +314,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d02-decisions"
@@ -3005,7 +3016,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 107
+    "xp_total": 114
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3016,6 +3027,7 @@
     "work/d01-first-program/d1-two-hostels.py.age",
     "work/d02-decisions/d2-clean-answer.py.age",
     "work/d02-decisions/d2-fix-limit.py.age",
+    "work/d02-decisions/d2-fix-or.py.age",
     "work/d02-decisions/d2-gate-program.py.age"
   ]
 }
